@@ -1,13 +1,11 @@
 ### Hi, I'm Scott
 
-I'm an electronics technician for NOAA's Hurricane Hunters. My role consists of flying into storms and operating and maintaining the airborne data systems that collect the weather data. Before this, I spent time in network operations and avionics, with a background spanning the Air Force, Air National Guard, and a few different federal roles.
+I'm an electronics technician with NOAA's Hurricane Hunters. I fly into storms and operate and maintain the airborne systems that collect the weather data. Before this I worked in network operations and avionics, with a background spanning the Air Force, the Air National Guard, and a few federal roles.
 
- I'm always working on adding new certifications and skills to my toolbox, and am currently focused on networking and Linux administration. I enjoy learning by building, so most of what's here is the practical side of that: real tools, real notes, and a homelab I use as a testbed.
+I'm always adding certifications and skills, and right now I'm focused on networking and Linux administration. I learn best by building, so most of what's here is the practical side of that: real tools, real notes, and a home lab I use as a testbed.
 
-**certPathForward** — my working log for the certification path: notes, labs, and small practical exercises as I move through Linux, security, and networking certifications.
+**[backyardBirdDetector](https://github.com/dSHollis/backyardBirdDetector)**: a self-hosted acoustic bird detector on a Raspberry Pi 5, which I built and ran for about three months. It was hands-on practice with Linux, networking, and data pipelines outside of work.
 
-**backyardBirdDetector** — a self-hosted acoustic bird detection setup running on a Raspberry Pi, built as a homelab project to get hands-on with Linux, networking, and data pipelines outside of work.
+**[LDGR]()** *(in progress)*: a personal data pipeline that logs purchases via Siri Shortcuts, then runs JSON → Python → database → plots.
 
-I've also got a couple of side projects in progress: a Python budgeting data pipeline tool for personal finance tracking, and a small text-based game I'm using to sharpen my Python skills. Those will show up here as they take shape.
-
-This is less a portfolio and more a working log, a record of what I'm building and learning along the way. Feel free to look around.
+More will show up as it takes shape. This is less a portfolio and more a working log of what I'm building and learning. Feel free to look around.
