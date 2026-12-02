@@ -4,8 +4,8 @@ I'm an electronics technician with NOAA's Hurricane Hunters. I fly into storms a
 
 I'm always adding certifications and skills, and right now I'm focused on networking and Linux administration. I learn best by building, so most of what's here is the practical side of that: real tools, real notes, and a home lab I use as a testbed.
 
-**[backyardBirdDetector](https://github.com/dSHollis/backyardBirdDetector)**: a self-hosted acoustic bird detector on a Raspberry Pi 5, which I built and ran for about three months. It was hands-on practice with Linux, networking, and data pipelines outside of work.
+**backyardBirdDetector**: a self-hosted acoustic bird detector on a Raspberry Pi 5, which I built and ran for about three months. It was hands-on practice with Linux, networking, and data pipelines outside of work.
 
-**[LDGR](https://github.com/dSHollis/LDGR)** *(in progress)*: a personal data pipeline that logs purchases via Siri Shortcuts, then runs JSON → Python → database → plots.
+**LDGR**: a personal data pipeline that logs purchases via Siri Shortcuts, then runs JSON → Python → database → plots.
 
 More will show up as it takes shape. This is less a portfolio and more a working log of what I'm building and learning. Feel free to look around.
